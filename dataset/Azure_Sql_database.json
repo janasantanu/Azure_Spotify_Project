@@ -1,0 +1,12 @@
+{
+	"name": "Azure_Sql_database",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "orange_sql_database",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	}
+}
