@@ -1,0 +1,15 @@
+{
+	"name": "jackfruit",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "8e69ae94-b63a-423b-a1dd-6e0647af03c1",
+		"tenantId": "b8bb2e45-bd51-4244-8a5d-9ec6a5ee7f3b"
+	}
+}
