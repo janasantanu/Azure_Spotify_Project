@@ -1,0 +1,17 @@
+{
+	"name": "orange_sql_database",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "cornprojectserver.database.windows.net",
+			"database": "corndatabase",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "cornspotify",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDNCQTRBRDJELUJBQ0QtNEE1NS04MEU0LTI1REU3OTNGMzU1NF84N2YwNTRiYy1iZjA1LTRkZmQtOGI0Yi02ZDNlMGMwNjc1NTEiDQp9"
+		}
+	}
+}
